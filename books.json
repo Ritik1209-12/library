@@ -1,0 +1,44 @@
+{
+    "1": {
+        "id": 1,
+        "title": "Python",
+        "author": "R.k.",
+        "total_copies": 20,
+        "available_copies": 20
+    },
+    "2": {
+        "id": 2,
+        "title": "DBMS",
+        "author": "R.k.",
+        "total_copies": 20,
+        "available_copies": 20
+    },
+    "3": {
+        "id": 3,
+        "title": "DBMS",
+        "author": "R.k.",
+        "total_copies": 20,
+        "available_copies": 20
+    },
+    "4": {
+        "id": 4,
+        "title": "C Programming",
+        "author": "R.k.",
+        "total_copies": 20,
+        "available_copies": 20
+    },
+    "5": {
+        "id": 5,
+        "title": "C Programming",
+        "author": "j. k.k.",
+        "total_copies": 30,
+        "available_copies": 30
+    },
+    "6": {
+        "id": 6,
+        "title": "Maths 2",
+        "author": "j. sharma",
+        "total_copies": 30,
+        "available_copies": 30
+    }
+}

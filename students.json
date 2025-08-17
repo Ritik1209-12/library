@@ -1,0 +1,17 @@
+{
+    "1": {
+        "name": "Ritik",
+        "enrollment_no": "",
+        "course": "",
+        "email": "",
+        "password": "78aa7dba300dca5cdb9f0c866e3ccab4d591108bcaedf21294a18418b5142a68"
+    },
+    "2": {
+        "id": 2,
+        "name": "rinki",
+        "enrollment_no": "2193948823",
+        "course": "BCA",
+        "email": "rs895483@gmail.com",
+        "password": "admin123"
+    }
+}
